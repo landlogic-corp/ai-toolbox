@@ -2,7 +2,7 @@
 
 <!-- Generated from the website by scripts/site_to_skill.py. Do not edit by hand: edit the website and run ./scripts/build-kit.sh -->
 
-This is everything on the brand guidelines website, page by page. Images referenced below are in `site-images/`: open them to see what good (and bad) work looks like before you make something similar.
+This is everything on the brand guidelines website, page by page. Images referenced below were in `site-images/` in the full brand kit, but are not included in this reduced skill. Use them if supplied separately; otherwise, don't imply they were inspected.
 
 Foundations
 

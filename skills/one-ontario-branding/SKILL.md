@@ -1,11 +1,11 @@
 ---
 name: one-ontario-branding
-description: One Ontario brand guidelines, with the official logos, colours, fonts, shapes, icons, example images and writing rules. Use this skill whenever you create, edit, review or style anything for One Ontario, including documents, reports, letters, slide decks, social posts, announcements, partner lockups, web pages, app screens, emails, covers, infographics, graphics or written copy, even if the user just says "make it on brand", "use our branding" or "OO style". Also use it to check existing work against the One Ontario brand.
+description: One Ontario brand guidelines, logo and font files, visual standards, and writing rules. Use this skill whenever you create, edit, review or style anything for One Ontario, including documents, reports, letters, slide decks, social posts, announcements, partner lockups, web pages, app screens, emails, covers, infographics, graphics or written copy, even if the user just says "make it on brand", "use our branding" or "OO style". Also use it to check existing work against the One Ontario brand.
 ---
 
 # One Ontario Branding
 
-This skill holds the One Ontario brand files, the full guidelines copied from the website (`guidelines.md`), and extra notes for AI (`references/`). To keep the skill lightweight, bulk images are packaged in `site-images.zip`, `assets-icons.zip` and `assets-shapes.zip`. Each archive preserves the original relative paths, such as `site-images/doc-1.jpg` and `assets/icons/ai.png`. Extract only the files needed to a temporary working folder, then use those original paths; don't unpack archives into this skill folder. If anything here disagrees with `guidelines.md`, follow `guidelines.md`: it comes straight from the website, which is the source of truth. Everything One Ontario makes should look and sound like it came from the same team.
+This skill holds the One Ontario brand guidelines (`guidelines.md`), the logo and font files, a few older examples, and extra notes for AI (`references/`). To keep it lightweight, the original `site-images/`, `assets/icons/` and `assets/shapes/` collections are not included. Paths to those files in the guidelines and references describe the full brand kit, not files available here. If an omitted official image, icon or shape is needed, ask the user to provide it or use a clearly labelled placeholder; never redraw or approximate official assets. If anything here disagrees with `guidelines.md`, follow `guidelines.md`: it comes straight from the website, which is the source of truth. Everything One Ontario makes should look and sound like it came from the same team.
 
 This skill covers One Ontario only. Other brands (LandLogic, Node Ventures, AECO Innovation Lab) have their own skills. Never mix two brands' colours, fonts or shapes in one piece, except in a partner lockup.
 
@@ -13,8 +13,8 @@ This skill covers One Ontario only. Other brands (LandLogic, Node Ventures, AECO
 
 1. **Work out what's being made**: document, deck, social post, cover, web/app UI, email, or written copy only.
 2. **Read the guidelines and references you need.** Always read `guidelines.md` first, then skim `references/brand-standards.md`. Add `references/language-and-positioning.md` for any writing. Add `references/recipes.md` for the layout recipe that matches the output.
-3. **Look at the examples.** Before making something that has an example on the website (an infographic, a document page, a social post, a photo choice), extract and open the matching image from `site-images.zip` and match its style. Images marked "Bad example" show what to avoid.
-4. **Use the real files from `assets/`.** Never redraw, retype or approximate the logo, the shapes or the icons. Shapes and icons are in `assets-shapes.zip` and `assets-icons.zip`; extract the required original PNG and embed it. Logos and fonts are directly available in `assets/`. Copy fonts from `assets/fonts/` if the output needs embedded fonts.
+3. **Look at the examples.** Use the samples in `assets/examples/`. Website images referenced in the guidelines are not bundled here; if a specific one is needed, ask the user to provide it rather than implying it was inspected.
+4. **Use the real files from `assets/`.** Never redraw, retype or approximate the logo, shapes or icons. The logo and fonts are included; the official icon and shape collections are not. Ask the user for an official icon or shape when needed, or use a clearly labelled placeholder. Copy fonts from `assets/fonts/` if the output needs embedded fonts.
 5. **Build it**, following the recipe.
 6. **Run the QA checklist** at the end of this file before you hand anything back, and fix what fails.
 
@@ -59,10 +59,10 @@ assets/
 ├── logos/          primary, reversed, on-bold-blue, black, white (SVG + PNG); greyscale (PNG)
 │   └── alternates/ powered-by-LandLogic (colour, reversed), portal (reversed), square (JPG)
 ├── fonts/          Rethink Sans variable TTFs (regular and italic, every weight), OFL licence
-└── examples/       older samples not shown on the website: back cover, RCI post, article post (the other examples are in site-images/)
+└── examples/       older samples not shown on the website: back cover, RCI post, article post (website samples are referenced but not included)
 ```
 
-`assets-icons.zip` and `assets-shapes.zip` contain original files at `assets/icons/<icon>.png` and `assets/shapes/<colour>/<shape>.png`. `site-images.zip` contains the original website examples at `site-images/<filename>`.
+The original `assets/icons/`, `assets/shapes/` and `site-images/` collections are not included in this reduced skill.
 
 Design decks, documents and letters yourself, following the rules and the example images. The older example posts (`examples/` and `site-images/post-*.jpg`) predate two current rules: they use Nunito and the "+" lockup. Follow their layout, not their typeface or lockup.
 
@@ -71,7 +71,6 @@ Design decks, documents and letters yourself, following the rules and the exampl
 | File | Read when |
 |---|---|
 | `guidelines.md` | Always, first. The whole website, page by page (generated; the source of truth) |
-| `site-images.zip` | Before making anything the website shows examples of. Extract and open the matching images |
 | `references/brand-standards.md` | Always. Logo, colour, themes, contrast, type, graphics, icons, imagery, layout and components |
 | `references/language-and-positioning.md` | Any writing: headlines, copy, captions, posts, emails, proposals |
 | `references/recipes.md` | Building a specific output: social post, article graphic, document, cover, slides, web/app UI, email |
@@ -90,7 +89,7 @@ Check every item before you return work:
 - [ ] Covers are dark theme. Interior pages are a solid colour, with only low-contrast line shapes (outline rings or stripes) and no bright floating shapes.
 - [ ] Every interior document page has the same Light Blue header band with the logo and document type.
 - [ ] No interior headline ends with a single word on its last line.
-- [ ] Shapes come from `assets/shapes`: 1 to 4 per layout, flat, rotated only in 90° steps, never making the layout busy or text hard to read.
+- [ ] Use only official shapes supplied by the user; never redraw or approximate missing brand shapes. Keep layouts clear and uncluttered.
 - [ ] Orange and Yellow are used sparingly.
 - [ ] Partner lockups use the vertical line, not a "+".
 - [ ] Copy reads as human: active voice, no needless em dashes, no stock AI phrases, Canadian spelling.

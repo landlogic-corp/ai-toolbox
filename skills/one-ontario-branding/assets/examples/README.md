@@ -1,6 +1,6 @@
 # Example layouts
 
-Older samples that aren't on the website. The other examples (Adviser package pages, the LandLogic and RESCON posts, the LandLogic logo) are in `site-images.zip` under `site-images/`.
+Older samples that aren't on the website. Other examples (Adviser package pages, the LandLogic and RESCON posts, the LandLogic logo) are referenced in `guidelines.md`, but their images aren't included in this reduced skill.
 
 Two of their details are out of date:
 - The social posts are set in Nunito, which is retired. Use Rethink Sans.
