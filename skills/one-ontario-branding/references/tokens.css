@@ -1,0 +1,56 @@
+/* One Ontario design tokens (V.1) */
+@import url("https://fonts.googleapis.com/css2?family=Rethink+Sans:wght@400;500;600;700;800&display=swap");
+
+:root {
+  /* Core palette */
+  --oo-dark-blue:  #173D81;
+  --oo-bold-blue:  #238CFF;
+  --oo-light-blue: #E9F4FF;
+  --oo-yellow:     #FFCD00;
+  --oo-orange:     #FF5C33;
+  --oo-white:      #FFFFFF;
+
+  /* Blue scale */
+  --oo-blue-50:  #E9F4FF;
+  --oo-blue-200: #4FA3FF;
+  --oo-blue-300: #238CFF;
+  --oo-blue-400: #1F72D5;
+  --oo-blue-500: #1C60B9;
+  --oo-blue-600: #1A4F9D;
+  --oo-blue-700: #173D81;
+  --oo-blue-800: #123167;
+  --oo-blue-900: #002040;
+
+  /* Text */
+  --oo-text:        var(--oo-dark-blue);
+  --oo-heading:     var(--oo-dark-blue);
+  --oo-subheading:  var(--oo-bold-blue);   /* large sizes only */
+  --oo-text-on-dark: var(--oo-white);
+  --oo-control-border: #7088AA;            /* 3:1+ on white */
+
+  /* Type */
+  --oo-font: "Rethink Sans", Arial, sans-serif;
+  --oo-font-fallback: Arial, Helvetica, sans-serif;
+  --oo-tracking: 0;
+  --oo-h1: 700 clamp(48px, 5vw, 64px)/1.0 var(--oo-font);
+  --oo-h2: 700 clamp(40px, 4.4vw, 56px)/1.05 var(--oo-font);
+  --oo-h3: 700 clamp(28px, 3vw, 40px)/1.1 var(--oo-font);
+  --oo-h4: 600 clamp(22px, 2.2vw, 28px)/1.2 var(--oo-font);
+  --oo-lead: 500 clamp(18px, 1.6vw, 22px)/1.4 var(--oo-font);
+  --oo-body: 500 clamp(16px, 1.2vw, 18px)/1.4 var(--oo-font);
+  --oo-label: 700 16px/1.4 var(--oo-font);  /* uppercase */
+
+  /* Spacing (8px system) */
+  --oo-space-1: 4px;  --oo-space-2: 8px;  --oo-space-3: 12px; --oo-space-4: 16px;
+  --oo-space-5: 24px; --oo-space-6: 32px; --oo-space-7: 48px; --oo-space-8: 64px; --oo-space-9: 96px;
+
+  /* Radius (no pills) */
+  --oo-radius-control: 6px;
+  --oo-radius-card: 14px;
+  --oo-radius-panel: 18px;
+}
+
+body { font: var(--oo-body); color: var(--oo-text); letter-spacing: var(--oo-tracking); }
+h1, h2, h3 { color: var(--oo-heading); letter-spacing: 0; }
+h4 { color: var(--oo-subheading); letter-spacing: 0; }
+a { color: inherit; text-decoration: underline; }
