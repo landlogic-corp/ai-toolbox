@@ -5,7 +5,7 @@ description: One Ontario brand guidelines, with the official logos, colours, fon
 
 # One Ontario Branding
 
-This skill holds everything for the One Ontario brand: the master asset files (`assets/`), the full guidelines copied from the website (`guidelines.md`), the example images shown on the website (`site-images/`), and extra notes for AI (`references/`). If anything here disagrees with `guidelines.md`, follow `guidelines.md`: it comes straight from the website, which is the source of truth. Everything One Ontario makes should look and sound like it came from the same team.
+This skill holds the One Ontario brand files, the full guidelines copied from the website (`guidelines.md`), and extra notes for AI (`references/`). To keep the skill lightweight, bulk images are packaged in `site-images.zip`, `assets-icons.zip` and `assets-shapes.zip`. Each archive preserves the original relative paths, such as `site-images/doc-1.jpg` and `assets/icons/ai.png`. Extract only the files needed to a temporary working folder, then use those original paths; don't unpack archives into this skill folder. If anything here disagrees with `guidelines.md`, follow `guidelines.md`: it comes straight from the website, which is the source of truth. Everything One Ontario makes should look and sound like it came from the same team.
 
 This skill covers One Ontario only. Other brands (LandLogic, Node Ventures, AECO Innovation Lab) have their own skills. Never mix two brands' colours, fonts or shapes in one piece, except in a partner lockup.
 
@@ -13,8 +13,8 @@ This skill covers One Ontario only. Other brands (LandLogic, Node Ventures, AECO
 
 1. **Work out what's being made**: document, deck, social post, cover, web/app UI, email, or written copy only.
 2. **Read the guidelines and references you need.** Always read `guidelines.md` first, then skim `references/brand-standards.md`. Add `references/language-and-positioning.md` for any writing. Add `references/recipes.md` for the layout recipe that matches the output.
-3. **Look at the examples.** Before making something that has an example on the website (an infographic, a document page, a social post, a photo choice), open the matching images in `site-images/` and match their style. Images marked "Bad example" show what to avoid.
-4. **Use the real files from `assets/`.** Never redraw, retype or approximate the logo, the shapes or the icons. Embed the actual SVG/PNG. Copy fonts from `assets/fonts/` if the output needs embedded fonts.
+3. **Look at the examples.** Before making something that has an example on the website (an infographic, a document page, a social post, a photo choice), extract and open the matching image from `site-images.zip` and match its style. Images marked "Bad example" show what to avoid.
+4. **Use the real files from `assets/`.** Never redraw, retype or approximate the logo, the shapes or the icons. Shapes and icons are in `assets-shapes.zip` and `assets-icons.zip`; extract the required original PNG and embed it. Logos and fonts are directly available in `assets/`. Copy fonts from `assets/fonts/` if the output needs embedded fonts.
 5. **Build it**, following the recipe.
 6. **Run the QA checklist** at the end of this file before you hand anything back, and fix what fails.
 
@@ -58,14 +58,11 @@ Always use a colour version unless black or white is genuinely required. Clear s
 assets/
 ├── logos/          primary, reversed, on-bold-blue, black, white (SVG + PNG); greyscale (PNG)
 │   └── alternates/ powered-by-LandLogic (colour, reversed), portal (reversed), square (JPG)
-├── shapes/         <colour>/<shape>.png
-│                   colours: blue-200, blue-400, blue-600, blue-800, orange, yellow, white (+ light-blue: quarter-ring, hatching, hatching-fine)
-│                   shapes: circle, half-circle, cup, quarter-ring, ring, quarter-disc, hatching, hatching-fine
-│                   extra: line-rings.png (thin outline rings) in blue-200, blue-600, blue-800, light-blue and white
-├── icons/          outline brand icons (some in a Light Blue circle): 3d-model, adviser, ai, checklist, city, cloud-data, community, community-focus, community-focus-circle, cycle, data-exchange, data-search, decision, engagement, family, funding, funding-support, goal, government, growth, home, housing-finance, housing-support, hub, innovation, investment-growth, leadership, location, mobile-app, network, partnership, performance, progress, progression, property, public-funding, pyramid, school, secure-communication, site-analysis, structure-review, systems-integration, target-audience, workflow
 ├── fonts/          Rethink Sans variable TTFs (regular and italic, every weight), OFL licence
 └── examples/       older samples not shown on the website: back cover, RCI post, article post (the other examples are in site-images/)
 ```
+
+`assets-icons.zip` and `assets-shapes.zip` contain original files at `assets/icons/<icon>.png` and `assets/shapes/<colour>/<shape>.png`. `site-images.zip` contains the original website examples at `site-images/<filename>`.
 
 Design decks, documents and letters yourself, following the rules and the example images. The older example posts (`examples/` and `site-images/post-*.jpg`) predate two current rules: they use Nunito and the "+" lockup. Follow their layout, not their typeface or lockup.
 
@@ -74,7 +71,7 @@ Design decks, documents and letters yourself, following the rules and the exampl
 | File | Read when |
 |---|---|
 | `guidelines.md` | Always, first. The whole website, page by page (generated; the source of truth) |
-| `site-images/` | Before making anything the website shows examples of. Open the images and look at them |
+| `site-images.zip` | Before making anything the website shows examples of. Extract and open the matching images |
 | `references/brand-standards.md` | Always. Logo, colour, themes, contrast, type, graphics, icons, imagery, layout and components |
 | `references/language-and-positioning.md` | Any writing: headlines, copy, captions, posts, emails, proposals |
 | `references/recipes.md` | Building a specific output: social post, article graphic, document, cover, slides, web/app UI, email |
